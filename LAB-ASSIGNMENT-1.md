@@ -2,3 +2,5 @@
 **Chat application:A user can create an account and add friends using their mobile number or email id. User can chat with any individual from his friends list, User can also create groups and invite his friends to join the group. In addition to that, media like images, video, location can be shared with friends and group**
 
 ANSWER: UML diagram for chat application is in the following link:[CHAT APPLICATION UML](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/Documentation/chatapp.JPG)
+
+2.)Create ZenHubTool Account. Create a board, 3 iterations, at least 5 tasks and show the analytics graph.
