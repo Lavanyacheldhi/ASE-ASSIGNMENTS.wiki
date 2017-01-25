@@ -10,6 +10,8 @@ ANSWER:
 
  Issues created--->[ISSUES](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/Milestones%20and%20Issues/Issues2.JPG)
 
+Boards for issues--->[Boards](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/Milestones%20and%20Issues/boards.JPG)
+
 
 Analytics graphs--->[GRAPH 1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/Graph/burndown1.JPG) [GRAPH2](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/Graph/burndown2.JPG) [GRAPH 3](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/Graph/burndown3.JPG)
 
