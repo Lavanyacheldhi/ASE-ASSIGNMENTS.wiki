@@ -21,6 +21,6 @@ Analytics graphs--->[GRAPH 1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/
 ANSWER: Wiki page created---->[WIKI SCREEN SHOT](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/Milestones%20and%20Issues/wiki.JPG)
 
 **4.)Create GitHub Account. Create a repository in remote Github. Clone it to local machine.
-Create 2 (Source and Documentation) directories in local github.Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.**
+     Create 2 (Source and Documentation) directories in local github.Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github.**
 
 ANSWER:Done with creation and cloning
