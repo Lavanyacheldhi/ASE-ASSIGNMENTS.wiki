@@ -8,4 +8,4 @@ ANSWER: UML diagram for chat application is in the following link:[CHAT APPLICAT
 ANSWER:
  Milestones created can be seen here ---> [MILESTONES](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/Milestones%20and%20Issues/milestones2.JPG)
 
-          Issues created--->[ISSUES](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/Milestones%20and%20Issues/issues2.JPG)
+ Issues created--->[ISSUES](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/Milestones%20and%20Issues/issues2.JPG)
