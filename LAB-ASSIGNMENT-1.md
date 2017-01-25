@@ -15,3 +15,5 @@ Analytics graphs--->[GRAPH 1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/
 
 
 **3.)Create Wiki page. Create a wiki page for your lab assignment through Github**
+
+ANSWER: Wiki page created---->[WIKI SCREEN SHOT](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/Milestones%20and%20Issues/wiki.JPG)
