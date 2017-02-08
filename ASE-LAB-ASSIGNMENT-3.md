@@ -87,10 +87,6 @@ WebStorm, HTML, CSS, JavaScript, Angular JS, AJAX, JLint, Bootstrap.
 
 ![spotify1](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/LAB%20ASSIGNMENT%203/Documentation/spotify1.JPG)
 
-* The code quality of the scripts is performed in JSLint.
-
-
-![jslint](https://github.com/Lavanyacheldhi/ASE-ASSIGNMENTS/blob/master/LAB%20ASSIGNMENT%203/Documentation/JLint.jpg)
 
 
 
